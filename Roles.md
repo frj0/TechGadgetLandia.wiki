@@ -1,8 +1,10 @@
 
-Francesco Sabarini: Scrum Master,Developer Frontend
+Francesco Sabarini: Developer 
 
-Emma: Developer Backend
+Emma: Developer 
 
-Virginia García : Developer Backend
+Virginia García : Scrum Master
 
-Iván Jeremias Monserratt: Developer Frontend
+Iván Jeremias Monserratt: Developer 
+
+Leandro Manuel Quiroga Perez : Developer
