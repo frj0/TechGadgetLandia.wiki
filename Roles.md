@@ -1,6 +1,6 @@
 
-Francesco Sabarini: Scrum Master,Developer
+Francesco Sabarini: Scrum Master,Developer Frontend
 
-Emma: Developer
+Emma: Developer Backend
 
-Virginia García : Developer 
+Virginia García : Developer Backend
