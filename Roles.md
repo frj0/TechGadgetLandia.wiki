@@ -1,5 +1,5 @@
 
-Franseco Sabarini: Scrum Master,Developer
+Francesco Sabarini: Scrum Master,Developer
 
 Emma: Developer
 
