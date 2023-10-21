@@ -29,3 +29,5 @@ Logra crear el milestone correspondiente al sprint. LOGRADO
 Logra llevar actualizado el kanban del proyecto. NO EVIDENCIA
 Logra documentar las ceremonias de planning y retrospective. NO EVIDENCIA
 Logra mantener actualizado el documento de proyecto [IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing). NO EVIDENCIA  EN PROCESO
+***
+
