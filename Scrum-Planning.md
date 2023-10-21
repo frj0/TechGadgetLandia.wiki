@@ -1,5 +1,5 @@
-20/10/2023: Reunión para chequear disponibilidad
+_**20/10/2023:**_ Reunión para chequear disponibilidad
 
-21/10/2023: Abordaremos las correcciones del Sprint 1 y la continuación del Sprint 2
+_**21/10/2023:**_ Abordaremos las correcciones del Sprint 1 y la continuación del Sprint 2
 
-22/10/2023: Finalización del Sprint 2 
+_**22/10/2023:**_ Finalización del Sprint 2 
