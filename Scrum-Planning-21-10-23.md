@@ -1,0 +1,1 @@
+Abordaremos las correcciones del Sprint 1 y la continuación del Sprint 2
