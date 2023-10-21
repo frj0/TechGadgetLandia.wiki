@@ -1,4 +1,5 @@
 Devolución Sprint 1 
+
 En relación al Frontend:
 * Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas. EN PROCESO. Se sugiere:
 * renombrar los nombres de las imágenes a fin de que los mismos sean representativos.
@@ -29,6 +30,6 @@ En relación a la Gestión de Proyecto:
 * Logra crear el milestone correspondiente al sprint. LOGRADO
 * Logra llevar actualizado el kanban del proyecto. NO EVIDENCIA
 * Logra documentar las ceremonias de planning y retrospective. NO EVIDENCIA
-* Logra mantener actualizado el documento de proyecto [IEEE830](https://docs.google.com/document/d/1iEXh7x6SQDkE3eHRmyorb-XhyrTbhQ1DIRcx3zFQnuM/edit?usp=sharing). NO EVIDENCIA  EN PROCESO
+* Logra mantener actualizado el documento de proyecto IEEE830. EN PROCESO
 
-Se continuará trabajando en las pautas que figuren como "en proceso" o "no evidencia" 
+**Se continuará trabajando en las pautas que figuren como "en proceso" o "no evidencia"**
